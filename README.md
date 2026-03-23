@@ -51,7 +51,7 @@ The project also demonstrates key JavaScript concepts such as:
 (Add screenshots here)
 
 Example:
-![App Screenshot](screenshot.png)
+![App Screenshot](project.png)
 
 ---
 
@@ -60,7 +60,7 @@ Example:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/kunalpara40/Todo-List-.git
 ```
 
 2. Navigate to project folder:
@@ -111,8 +111,8 @@ This project is open source and available under the MIT License.
 
 **Kunal Paraskar**
 
-* GitHub: https://github.com/your-username
-* LinkedIn: (Add your LinkedIn link)
+* GitHub: https://github.com/kunalpara40
+* LinkedIn: https://www.linkedin.com/in/kunal-paraskar-b00480289/
 
 ---
 
